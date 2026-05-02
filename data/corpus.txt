@@ -1,0 +1,1715 @@
+人工智能技术正在快速发展，深度学习算法在各个领域取得重大突破。
+机器学习模型的训练需要大量数据，GPU加速计算成为关键技术。
+自然语言处理技术的进步使得机器翻译和文本生成更加准确。
+计算机视觉领域，卷积神经网络在图像识别任务中表现出色。
+强化学习算法在游戏AI和机器人控制中展现出强大能力。
+大语言模型如GPT系列在文本理解和生成方面取得革命性进展。
+Transformer架构改变了NLP领域的研究方向，注意力机制成为核心。
+知识图谱技术在信息检索和智能问答系统中发挥重要作用。
+计算机芯片的性能提升推动了人工智能技术的快速发展。
+云计算平台为AI模型训练提供了强大的计算资源支持。
+边缘计算技术使得AI模型可以在设备端实时运行。
+联邦学习技术解决了数据隐私保护与模型训练之间的矛盾。
+自动机器学习AutoML降低了AI应用的门槛，让更多人受益。
+生成式AI技术可以创作艺术作品、编写代码和生成内容。
+多模态AI模型能够同时处理文本、图像和音频等多种信息。
+自动驾驶技术依赖于计算机视觉和传感器融合技术。
+智能语音助手如Siri和小爱同学已经融入日常生活。
+计算机图形学技术在游戏开发和虚拟现实中广泛应用。
+区块链技术与AI结合，为数据安全和信任机制提供新方案。
+量子计算的发展可能为AI算法带来新的突破。
+智能推荐系统在电商平台和内容平台中发挥重要作用。
+情感分析技术可以识别用户文本中的情绪和态度。
+命名实体识别技术从文本中提取人名、地名和机构名。
+语义理解技术让机器更好地理解人类语言的真实含义。
+语音识别技术将音频转换为文本，准确率不断提升。
+语音合成技术可以生成自然流畅的人声。
+机器翻译技术打破了语言障碍，促进了全球交流。
+文本摘要技术可以自动提取文章的核心要点。
+信息抽取技术从非结构化文本中提取结构化信息。
+知识蒸馏技术将大模型的知识迁移到小模型中。
+模型压缩技术使得AI模型可以在移动设备上运行。
+模型量化技术减少了模型的存储和计算开销。
+神经网络架构搜索NAS自动寻找最优的网络结构。
+迁移学习技术将一个领域学到的知识应用到另一个领域。
+领域适应技术解决了不同领域数据分布差异的问题。
+few-shot learning让模型只需少量样本就能学习新任务。
+zero-shot learning让模型能够识别从未见过的类别。
+持续学习技术让模型可以不断学习新的知识而不遗忘。
+可解释AI技术帮助理解模型决策的原因和过程。
+对抗样本技术测试模型的鲁棒性和安全性。
+模型水印技术保护AI模型的知识产权。
+AI伦理研究关注人工智能技术的社会影响和道德规范。
+AI安全研究保护AI系统免受攻击和滥用。
+数据增强技术扩充训练数据，提高模型泛化能力。
+正则化技术防止模型过拟合，提高模型的泛化能力。
+优化算法如Adam和SGD在模型训练中发挥关键作用。
+学习率调度策略对模型训练效果有重要影响。
+batch normalization技术加速了深度神经网络的训练。
+dropout技术随机丢弃神经元，防止过拟合。
+残差连接解决了深度网络训练中的梯度消失问题。
+注意力机制让模型能够关注输入中的重要部分。
+多头注意力机制增强了模型的表示能力。
+位置编码让Transformer能够捕捉序列的顺序信息。
+词嵌入技术将词语映射到连续的向量空间。
+BERT模型在各种NLP任务上取得了state-of-the-art效果。
+GPT模型通过自回归方式生成连贯的文本。
+T5模型将所有NLP任务统一为文本到文本的格式。
+RoBERTa模型改进了BERT的预训练策略，效果更好。
+ALBERT模型减少了BERT的参数数量，提高了训练效率。
+DistilBERT模型通过知识蒸馏压缩了BERT模型。
+ELECTRA模型采用新的预训练目标，效率更高。
+ViT模型将Transformer应用于图像分类任务。
+Swin Transformer在计算机视觉领域取得重大突破。
+CLIP模型连接了文本和图像的表示空间。
+DALL-E模型可以根据文本描述生成图像。
+Stable Diffusion模型实现了高质量的文本到图像生成。
+YOLO系列模型在目标检测任务中速度快且准确率高。
+Faster R-CNN是经典的两阶段目标检测算法。
+Mask R-CNN可以同时进行目标检测和实例分割。
+U-Net在医学图像分割任务中表现出色。
+GAN生成对抗网络在图像生成领域取得显著成果。
+CycleGAN实现了无配对图像到图像的转换。
+StyleGAN可以生成高质量的人脸图像。
+VAE变分自编码器学习数据的潜在表示。
+扩散模型Diffusion Model在生成任务中超越了GAN。
+LSTM长短期记忆网络在序列建模中广泛应用。
+GRU门控循环单元是LSTM的简化版本。
+Seq2Seq模型在机器翻译和文本摘要中应用广泛。
+Encoder-Decoder架构是序列到序列任务的标准框架。
+Beam Search在生成任务中用于寻找最优输出序列。
+Teacher Forcing加速了Seq2Seq模型的训练。
+Attention Mechanism让模型能够动态关注输入的不同部分。
+Self-Attention自注意力机制是Transformer的核心。
+Multi-Head Attention多头注意力增强了模型的表示能力。
+Positional Encoding位置编码让模型理解序列顺序。
+Layer Normalization层归一化稳定了训练过程。
+Residual Connection残差连接解决了梯度消失问题。
+Feed Forward Network前馈神经网络是Transformer的组成部分。
+Tokenization分词是NLP任务的第一步。
+Subword Tokenization子词分词解决了未登录词问题。
+BPE Byte Pair Encoding是常用的子词分词算法。
+WordPiece是BERT使用的分词方法。
+SentencePiece支持多种语言的无监督分词。
+Embedding Layer嵌入层将离散token转换为连续向量。
+Word2Vec是经典的词嵌入算法。
+GloVe基于全局词共现矩阵学习词嵌入。
+FastText考虑了子词信息，适合处理形态丰富的语言。
+ELMo使用双向LSTM学习上下文相关的词嵌入。
+ULMFiT提出了通用的语言模型微调方法。
+GPT-1开启了自回归语言模型的预训练时代。
+BERT使用双向编码器进行预训练。
+RoBERTa优化了BERT的预训练过程。
+ALBERT通过参数共享降低了模型复杂度。
+DistilBERT通过知识蒸馏压缩BERT模型。
+T5将所有任务统一为文本到文本格式。
+BART结合了双向编码器和自回归解码器。
+PEGASUS专门用于文本摘要任务的预训练模型。
+ERNIE引入了知识增强的预训练方法。
+ERNIE 2.0通过多任务学习增强模型能力。
+XLNet使用排列语言模型进行预训练。
+ELECTRA使用替换token检测任务进行预训练。
+DeBERTa增强了位置编码的表示能力。
+Longformer解决了长文本处理的计算复杂度问题。
+Reformer使用局部敏感哈希注意力提高效率。
+Performer使用随机特征注意力降低计算复杂度。
+Linformer将自注意力复杂度降为线性。
+GPT-2展示了语言模型的缩放定律。
+GPT-3实现了few-shot和zero-shot学习能力。
+Codex专门用于代码生成的GPT模型。
+InstructGPT通过人类反馈强化学习对齐模型。
+ChatGPT在对话系统中取得突破性进展。
+GPT-4具有多模态能力，性能更加强大。
+PaLM展示了大规模语言模型的涌现能力。
+Chinchilla优化了模型缩放策略。
+LLaMA开源了高效的大语言模型。
+Alpaca基于LLaMA进行指令微调。
+Vicuna在对话能力上接近GPT-4。
+Llama 2开源了更强大的语言模型。
+Mistral高效的开源语言模型。
+Mixtral混合专家模型，性能优异。
+Qwen阿里开源的大语言模型。
+Baichuan百川开源的大语言模型。
+InternLM书生开源的大语言模型。
+Phi小而强大的语言模型。
+Gemma谷歌开源的语言模型。
+OLMo完全开源的语言模型项目。
+RetNet替代Transformer的高效架构。
+Mamba基于结构化状态空间模型的高效架构。
+RWKV循环神经网络与Transformer的混合架构。
+H3基于状态空间模型的序列建模。
+FlashAttention加速了注意力计算。
+FlashAttention-2进一步优化了注意力计算效率。
+PagedAttention优化了批处理推理中的内存管理。
+vLLM使用PagedAttention实现高效的大模型推理。
+Text Generation Inference Hugging Face的大模型推理框架。
+TGI支持动态批处理和连续批处理。
+vLLM的吞吐量显著高于传统推理框架。
+DeepSpeed优化了大模型训练的内存和计算效率。
+ZeRO优化器减少了模型训练的内存占用。
+Megatron-LM大规模Transformer模型训练框架。
+Fairseq序列建模工具包，支持多种模型。
+Hugging Face Transformers最流行的NLP模型库。
+Hugging Face Accelerate简化了分布式训练。
+Hugging Face PEFT参数高效微调方法。
+LoRA低秩适应，高效的微调方法。
+AdaLoRA自适应的低秩适应方法。
+IA3仅调整激活值的高效微调方法。
+Prefix Tuning优化前缀向量的微调方法。
+Prompt Tuning冻结模型，仅调整prompt嵌入。
+P-Tuning v2结合了前缀调优和参数高效微调。
+QLoRA使用4位量化的低秩适应方法。
+AWQ激活感知权重量化方法。
+GPTQ针对生成任务优化的量化方法。
+BitsAndBytes支持4位和8位量化。
+GGUF用于高效推理的模型格式。
+llama.cpp高效的大模型推理框架。
+Ollama简化了大模型的本地部署和运行。
+LangChain大语言模型应用开发框架。
+LlamaIndex数据连接和检索增强生成框架。
+Haystack端到端的NLP应用框架。
+DSPy将语言模型调用视为函数编程。
+Guidance用于控制语言模型生成的框架。
+ outlines结构化生成的框架。
+Jsonformer确保生成符合JSON schema的输出。
+Guardrails为LLM应用添加验证和防护。
+NeMo Guardrails专门用于对话系统的防护框架。
+RAG检索增强生成，结合检索和生成。
+Vector Database向量数据库，存储和检索向量嵌入。
+FAISS高效的向量相似度搜索库。
+Chroma轻量级的向量数据库。
+Pinecone云原生向量数据库。
+Weaviate开源向量数据库。
+Milvus开源向量数据库。
+Qdrant开源向量搜索引擎。
+ChromaDB开源嵌入数据库。
+PGVector PostgreSQL的向量扩展。
+Redis Stack支持向量搜索的Redis。
+Elasticsearch支持向量搜索的搜索引擎。
+Solr支持向量搜索的搜索引擎。
+RAGAS RAG系统评估框架。
+TruLens用于追踪和评估LLM应用。
+LangSmith LangChain的调试和评估平台。
+LangFuse开源的LLM应用追踪平台。
+Prompt Engineering提示工程，优化LLM输出。
+Few-Shot Prompting提供示例指导模型输出。
+Chain-of-Thought思维链提示，让模型逐步推理。
+Tree-of-Thoughts思维树提示，探索多个推理路径。
+Graph-of-Thoughts思维图提示，结构化推理。
+Retrieval-Augmented Prompting结合检索的提示。
+Automatic Prompt Engineer自动优化提示。
+Prompt Chaining将复杂任务分解为多个提示步骤。
+Self-Consistency采样多个推理路径，选择最一致的。
+Self-Reflection让模型反思自己的输出。
+ReAct结合推理和行动的提示框架。
+Plan-and-Execute先规划再执行的框架。
+Function Calling让模型调用外部工具。
+Tool Use让模型使用各种工具完成任务。
+Agent基于LLM的自主智能体。
+AutoGPT自主执行复杂任务的AI代理。
+BabyAGI简化的AI代理框架。
+Camel角色play的AI代理框架。
+AutoGen多代理协作框架。
+LangGraph基于图的代理工作流框架。
+CrewAI角色扮演的多代理框架。
+ChatDev模拟软件开发团队的AI代理。
+MetaGPT基于元编程的多代理框架。
+AgentGPT在浏览器中运行的自主AI代理。
+GodMode探索不同AI模型能力的平台。
+Multi-Agent Systems多代理系统，协作完成任务。
+Role-Based Collaboration基于角色的多代理协作。
+Communication Protocols代理之间的通信协议。
+Task Decomposition任务分解，将复杂任务拆分为子任务。
+Coordination Mechanisms代理之间的协调机制。
+Conflict Resolution解决代理之间的冲突。
+Collective Intelligence集体智能，多个代理协作。
+Swarm Intelligence群体智能，模拟生物群体行为。
+Emergent Behavior涌现行为，系统整体表现出个体没有的特性。
+Scaling Laws缩放定律，模型性能与参数、数据量的关系。
+Chinchilla Scaling优化数据和计算的缩放策略。
+Compute-Optimal计算最优的模型缩放。
+Instruction Tuning指令微调，让模型遵循指令。
+RLHF基于人类反馈的强化学习。
+RLAIF基于AI反馈的强化学习。
+PPO近端策略优化，RLHF中常用的算法。
+DPO直接偏好优化，替代PPO的高效方法。
+ORPO优化的偏好优化方法。
+IPO迭代的偏好优化方法。
+KTO知识蒸馏与偏好优化结合。
+Alignment模型对齐，让模型行为符合人类期望。
+Safety安全，防止模型生成有害内容。
+Alignment Tax对齐可能带来的性能损失。
+Red Teaming红队测试，攻击模型以发现安全漏洞。
+Adversarial Attacks对抗攻击，测试模型鲁棒性。
+Data Poisoning数据投毒，污染训练数据。
+Model Stealing模型窃取，攻击模型的知识产权。
+Membership Inference成员推断，推断训练数据信息。
+Model Extraction模型提取，复制目标模型的行为。
+Backdoor Attacks后门攻击，在模型中植入隐藏功能。
+Prompt Injection提示注入，操纵模型输出。
+Jailbreaking越狱，绕过模型的安全限制。
+Guardrails防护栏，防止有害输出。
+Content Moderation内容审核，过滤不当内容。
+Watermarking模型水印，保护知识产权。
+Fingerprinting模型指纹，识别模型来源。
+Dataset Distillation数据集蒸馏，用小样本保留大数据集信息。
+Model Distillation模型蒸馏，知识从大模型迁移到小模型。
+Self-Distillation自蒸馏，模型自己教自己。
+Multi-Teacher Distillation多教师蒸馏，从多个模型学习。
+Task-Distillation任务蒸馏，学习特定任务的知识。
+Data Augmentation数据增强，扩充训练数据。
+Back Translation回译，文本数据增强方法。
+EDA简单数据增强，同义词替换、插入、删除、交换。
+AEDA插入停用词的数据增强方法。
+CTG条件文本生成，生成特定风格的文本。
+Back-Translation回译，翻译再翻译回原语言。
+Synonym Replacement同义词替换。
+Random Insertion随机插入。
+Random Deletion随机删除。
+Random Swap随机交换。
+MixUp混合样本数据增强。
+CutMix剪切粘贴数据增强。
+Manifold Mixup流形上的混合增强。
+R-Drop正则化dropout，提高模型鲁棒性。
+Label Smoothing标签平滑，防止过拟合。
+Focal Loss聚焦损失，处理类别不平衡。
+Dice Loss Dice系数损失，用于分割任务。
+IoU Loss交并比损失，用于目标检测和分割。
+Cross-Entropy Loss交叉熵损失，分类任务常用。
+MSE Loss均方误差损失，回归任务常用。
+MAE Loss平均绝对误差损失。
+Huber Loss鲁棒的回归损失。
+Triplet Loss三元组损失，用于度量学习。
+Contrastive Loss对比损失，用于表示学习。
+InfoNCE Loss对比学习中常用的损失函数。
+SimCLR简单对比学习框架。
+MoCo动量对比学习。
+SimSiam孪生网络，无需负样本的对比学习。
+BYOL引导自己的潜在表示，无需负样本。
+Barlow Twins基于相关性的表示学习。
+VICReg方差不变性协方差正则化。
+SimCSE简单对比句子嵌入。
+SupCLIP监督对比学习与CLIP结合。
+CLIP对比语言-图像预训练。
+ALIGN更大规模的视觉语言预训练。
+BLIP引导语言图像预训练。
+BLIP-2改进的视觉语言模型。
+Flamingo视觉语言模型，支持少样本学习。
+PaLM-E具身语言模型，连接语言和机器人。
+GPT-4V GPT-4的视觉版本。
+Gemini谷歌的多模态大模型。
+Claude 3 Anthropic的多模态模型。
+Qwen-VL阿里的多模态大模型。
+InternVL书生的多模态大模型。
+CogVLM智谱的多模态大模型。
+LLaVA大语言和视觉助手。
+LLaVA-1.5改进的多模态对话模型。
+VisProg视觉编程，组合视觉模型完成复杂任务。
+ViperGPT将视觉查询转换为Python代码执行。
+SeeClick视觉语言模型操作GUI界面。
+ScreenAgent基于屏幕理解的AI代理。
+Multimodal Chain-of-Thought多模态思维链。
+Visual Grounding视觉定位，定位文本描述的对象。
+Visual Question Answering视觉问答，回答关于图像的问题。
+Image Captioning图像描述，生成图像的文本描述。
+Text-to-Image Generation文本到图像生成。
+Image-to-Image Translation图像到图像转换。
+Image Editing图像编辑。
+Inpainting图像修复，填充缺失部分。
+Outpainting图像扩展，扩展图像边界。
+Super-Resolution超分辨率，提高图像分辨率。
+Image Restoration图像恢复，去除噪声和模糊。
+Object Detection目标检测，定位和识别对象。
+Instance Segmentation实例分割，区分每个对象实例。
+Semantic Segmentation语义分割，按类别分割图像。
+Panoptic Segmentation全景分割，结合实例和语义分割。
+Image Classification图像分类，识别图像类别。
+Object Tracking目标跟踪，追踪视频中的对象。
+Action Recognition动作识别，识别人类动作。
+Video Understanding视频理解，分析视频内容。
+Audio Classification音频分类。
+Speech Recognition语音识别。
+Speech Synthesis语音合成。
+Text-to-Speech文本到语音。
+Speech-to-Text语音到文本。
+Speaker Verification说话人验证。
+Speaker Identification说话人识别。
+Sound Event Detection声音事件检测。
+Audio Source Separation音频源分离。
+Music Generation音乐生成。
+Voice Conversion声音转换。
+Text-to-Audio文本到音频生成。
+Multimodal Fusion多模态融合，整合不同模态信息。
+Early Fusion早期融合，在输入层融合。
+Late Fusion晚期融合，在决策层融合。
+Hybrid Fusion混合融合，结合早期和晚期融合。
+Cross-Attention跨模态注意力。
+Co-Attention协同注意力。
+Gated Fusion门控融合。
+Attention Pooling注意力池化。
+Modality-Aware Fusion感知模态的融合。
+Adaptive Fusion自适应融合。
+Dynamic Fusion动态融合。
+Cross-Modal Retrieval跨模态检索。
+Image-Text Retrieval图文检索。
+Video-Text Retrieval视频文本检索。
+Audio-Text Retrieval音频文本检索。
+Cross-Modal Alignment跨模态对齐。
+Contrastive Learning对比学习在多模态中的应用。
+Vision-Language Pre-training视觉语言预训练。
+Vision Transformer视觉Transformer。
+Swin Transformer Swin视觉Transformer。
+Vision-Language Models视觉语言模型。
+Generative AI生成式人工智能。
+Foundation Models基础模型。
+Large Language Models大语言模型。
+Generative Models生成模型。
+Diffusion Models扩散模型。
+Autoregressive Models自回归模型。
+Flow-Based Models基于流的模型。
+Energy-Based Models基于能量的模型。
+Score-Based Models基于分数的模型。
+Normalizing Flows标准化流。
+Variational Autoencoders变分自编码器。
+Generative Adversarial Networks生成对抗网络。
+Transformer Models Transformer模型。
+Sequence Models序列模型。
+Recurrent Neural Networks循环神经网络。
+Convolutional Neural Networks卷积神经网络。
+Graph Neural Networks图神经网络。
+Graph Convolutional Networks图卷积网络。
+Graph Attention Networks图注意力网络。
+Graph Transformers图Transformer。
+Message Passing Neural Networks消息传递神经网络。
+Knowledge Graphs知识图谱。
+Knowledge Graph Embedding知识图谱嵌入。
+Knowledge Graph Completion知识图谱补全。
+Entity Linking实体链接。
+Entity Resolution实体解析。
+Relation Extraction关系抽取。
+Event Extraction事件抽取。
+Temporal Knowledge Graphs时序知识图谱。
+Dynamic Knowledge Graphs动态知识图谱。
+Knowledge Graph Reasoning知识图谱推理。
+Rule Learning规则学习。
+Ontology Engineering本体工程。
+Semantic Web语义网。
+RDF资源描述框架。
+OWL Web本体语言。
+SPARQL RDF查询语言。
+Linked Data链接数据。
+Semantic Search语义搜索。
+Question Answering问答系统。
+Machine Reading Comprehension机器阅读理解。
+Open-Domain QA开放域问答。
+Closed-Domain QA封闭域问答。
+Extractive QA抽取式问答。
+Generative QA生成式问答。
+Conversational QA对话式问答。
+Commonsense QA常识问答。
+Visual QA视觉问答。
+Tabular QA表格问答。
+Math QA数学问答。
+Code QA代码问答。
+Multi-Hop QA多跳问答。
+Retriever-Reader检索器-阅读器架构。
+Dense Passage Retrieval密集段落检索。
+BM25传统的信息检索算法。
+TF-IDF词频-逆文档频率。
+Inverse Document Frequency逆文档频率。
+Term Frequency词频。
+Vector Space Model向量空间模型。
+Probabilistic Retrieval概率检索。
+Language Modeling for IR信息检索的语言模型方法。
+Learning to Rank排序学习。
+Pointwise Ranking逐点排序。
+Pairwise Ranking成对排序。
+Listwise Ranking列表排序。
+LambdaMART常用的排序学习算法。
+XGBoost极端梯度提升。
+LightGBM轻量级梯度提升机。
+CatBoost处理类别特征的梯度提升。
+Gradient Boosting梯度提升。
+Random Forest随机森林。
+Decision Trees决策树。
+Ensemble Methods集成方法。
+Bagging装袋法。
+Boosting提升法。
+Stacking堆叠法。
+Blending混合法。
+Voting投票法。
+Averaging平均法。
+Weighted Averaging加权平均法。
+Feature Engineering特征工程。
+Feature Selection特征选择。
+Feature Extraction特征提取。
+Dimensionality Reduction降维。
+PCA主成分分析。
+t-SNE t分布随机邻域嵌入。
+UMAP均匀流形近似与投影。
+LDA线性判别分析。
+NMF非负矩阵分解。
+ICA独立成分分析。
+Autoencoder自编码器用于降维。
+Clustering聚类。
+K-Means K均值聚类。
+Hierarchical Clustering层次聚类。
+DBSCAN基于密度的聚类。
+Gaussian Mixture Models高斯混合模型。
+Spectral Clustering谱聚类。
+Mean Shift均值漂移聚类。
+Agglomerative Clustering凝聚层次聚类。
+Dendrogram树状图。
+Silhouette Score轮廓系数。
+Davies-Bouldin Index戴维斯-鲍尔丁指数。
+Calinski-Harabasz Index卡林斯基-哈拉巴斯指数。
+Elbow Method手肘法。
+Gap Statistic间隙统计量。
+Anomaly Detection异常检测。
+Outlier Detection离群点检测。
+Isolation Forest孤立森林。
+One-Class SVM单类支持向量机。
+Autoencoder for Anomaly Detection自编码器异常检测。
+VAE for Anomaly Detection变分自编码器异常检测。
+GAN for Anomaly Detection GAN异常检测。
+Local Outlier Factor局部离群因子。
+Histogram-Based Outlier Score基于直方图的离群分数。
+DAGMM深度自编码高斯混合模型。
+Deep SVDD深度单类支持向量数据描述。
+OC-SVM单类支持向量机。
+Isolation Forest孤立森林。
+Elliptic Envelope椭圆包络。
+Novelty Detection新颖性检测。
+Concept Drift概念漂移检测。
+Data Drift数据漂移检测。
+Covariate Shift协变量偏移。
+Label Shift标签偏移。
+Prior Shift先验偏移。
+Concept Shift概念偏移。
+Domain Adaptation领域适应。
+Domain Generalization领域泛化。
+Transfer Learning迁移学习。
+Multi-Task Learning多任务学习。
+Meta Learning元学习。
+Few-Shot Learning少样本学习。
+One-Shot Learning单样本学习。
+Zero-Shot Learning零样本学习。
+Low-Shot Learning低样本学习。
+Data Scarcity数据稀缺。
+Imbalanced Data不平衡数据。
+Class Imbalance类别不平衡。
+Oversampling过采样。
+Undersampling欠采样。
+SMOTE合成少数类过采样技术。
+ADASYN自适应合成采样方法。
+Borderline-SMOTE边界SMOTE。
+SMOTEENN SMOTE与Edited Nearest Neighbors结合。
+SMOTETomek SMOTE与Tomek Links结合。
+Class Weights类别权重。
+Cost-Sensitive Learning代价敏感学习。
+Ensemble Sampling集成采样。
+Hard Example Mining难例挖掘。
+Curriculum Learning课程学习。
+Self-Paced Learning自步学习。
+Active Learning主动学习。
+Query Strategy查询策略。
+Uncertainty Sampling不确定性采样。
+Margin Sampling边际采样。
+Entropy Sampling熵采样。
+QBC Query-by-Committee委员会查询。
+Random Sampling随机采样。
+Expected Model Change预期模型变化。
+Expected Error Reduction预期误差减少。
+Variance Reduction方差减少。
+Bayesian Active Learning贝叶斯主动学习。
+Bayesian Optimization贝叶斯优化。
+Gaussian Processes高斯过程。
+Acquisition Function获取函数。
+Expected Improvement期望改进。
+Probability of Improvement改进概率。
+Upper Confidence Bound上置信界。
+Thompson Sampling汤普森采样。
+Random Search随机搜索。
+Grid Search网格搜索。
+Hyperparameter Tuning超参数调优。
+Hyperopt超参数优化库。
+Optuna自动超参数优化框架。
+Ray Tune分布式超参数调优。
+Weights & Biases实验追踪和超参数调优。
+MLflow机器学习生命周期管理。
+DVC数据版本控制。
+Git LFS大文件存储。
+Model Versioning模型版本控制。
+Experiment Tracking实验追踪。
+Artifact Management工件管理。
+Model Registry模型注册。
+Model Deployment模型部署。
+Model Serving模型服务。
+Model Monitoring模型监控。
+Model Retraining模型再训练。
+MLOps机器学习运维。
+AIOps AI运维。
+DevOps开发运维。
+CI/CD持续集成/持续部署。
+DataOps数据运维。
+Feature Store特征存储。
+Data Pipeline数据管道。
+ETL抽取-转换-加载。
+ELT抽取-加载-转换。
+Data Lake数据湖。
+Data Warehouse数据仓库。
+Data Mart数据集市。
+Data Lakehouse数据湖仓。
+Data Governance数据治理。
+Data Quality数据质量。
+Data Profiling数据剖析。
+Data Cleansing数据清洗。
+Data Integration数据集成。
+Data Transformation数据转换。
+Data Encoding数据编码。
+One-Hot Encoding独热编码。
+Label Encoding标签编码。
+Ordinal Encoding序数编码。
+Binary Encoding二进制编码。
+Frequency Encoding频率编码。
+Mean Encoding均值编码。
+Target Encoding目标编码。
+Weight of Evidence证据权重。
+WOE证据权重。
+IV信息值。
+Feature Scaling特征缩放。
+Normalization归一化。
+Standardization标准化。
+Min-Max Scaling最小-最大缩放。
+Robust Scaling鲁棒缩放。
+Log Transformation对数变换。
+Box-Cox Transformation Box-Cox变换。
+Yeo-Johnson Transformation Yeo-Johnson变换。
+Power Transformation幂变换。
+Quantile Transformation分位数变换。
+Rank Transformation秩变换。
+Discretization离散化。
+Binning分箱。
+Equal Width Binning等宽分箱。
+Equal Frequency Binning等频分箱。
+K-Means Binning K均值分箱。
+Decision Tree Binning决策树分箱。
+Feature Interaction特征交互。
+Polynomial Features多项式特征。
+Cross Features交叉特征。
+Feature Crossing特征交叉。
+AutoEncoder Feature Learning自编码器特征学习。
+Representation Learning表示学习。
+Contrastive Representation Learning对比表示学习。
+Self-Supervised Learning自监督学习。
+Pretext Tasks pretext任务。
+Contrastive Learning对比学习。
+Momentum Contrast动量对比。
+MoCo v2 MoCo第二版。
+MoCo v3 MoCo第三版。
+SimCLR v2 SimCLR第二版。
+Barlow Twins巴洛双胞胎。
+VICReg VICReg方法。
+SwAV SwAV方法。
+DINO DINO方法。
+BYOL BYOL方法。
+SimSiam SimSiam方法。
+MocoV2动量对比第二版。
+CLIP对比语言图像预训练。
+ALIGN ALIGN方法。
+FLAVA FLAVA方法。
+FLAVA通用视觉语言模型。
+Florence Florence视觉基础模型。
+CoCa对比描述符。
+BEiT图像Transformer双向编码器表示。
+MAE掩码自编码器。
+SimMIM简单掩码图像建模。
+iBOT图像BERT。
+CAE对比自编码器。
+PeCo感知码本。
+VQ-VAE向量量化变分自编码器。
+VQ-VAE-2 VQ-VAE第二版。
+VQ-GAN VQ生成对抗网络。
+Taming Transformers驯服Transformer。
+MaskGIT掩码生成图像Transformer。
+MUSE多模态语义嵌入。
+MUGEN多模态游戏理解。
+ImageBind图像绑定。
+AudioCLIP音频CLIP。
+AudioLM音频语言模型。
+MusicLM音乐语言模型。
+Speak2Label说话到标签。
+Text-to-Video文本到视频生成。
+Video LDM视频潜在扩散模型。
+Runway Gen-1 Runway第一代生成模型。
+Runway Gen-2 Runway第二代生成模型。
+Stable Video Diffusion稳定视频扩散。
+Sora OpenAI的视频生成模型。
+VideoCrafter视频生成模型。
+ModelScope Text-to-Video ModelScope文本到视频。
+CogVideo智谱的视频生成模型。
+Video Generation视频生成。
+Video Editing视频编辑。
+Video-to-Video视频到视频转换。
+Text-to-3D文本到3D生成。
+DreamFusion基于分数蒸馏的3D生成。
+Magic3D魔法3D。
+Instant3D即时3D。
+DreamGaussian Dream高斯。
+Text2Mesh文本到网格。
+Point-E点云生成模型。
+Shap-E形状生成模型。
+3D Generation 3D生成。
+3D Reconstruction 3D重建。
+NeRF神经辐射场。
+Instant NGP即时神经图形基元。
+Gaussian Splatting高斯溅射。
+SDF符号距离函数。
+Marching Cubes移动立方体算法。
+Texture Synthesis纹理合成。
+Material Generation材质生成。
+Scene Understanding场景理解。
+3D Scene Understanding 3D场景理解。
+3D Object Detection 3D目标检测。
+3D Semantic Segmentation 3D语义分割。
+3D Instance Segmentation 3D实例分割。
+3D Tracking 3D追踪。
+SLAM同时定位与建图。
+Visual SLAM视觉SLAM。
+LiDAR SLAM激光雷达SLAM。
+Visual-Inertial SLAM视觉惯性SLAM。
+Structure from Motion运动恢复结构。
+SfM运动恢复结构。
+Multi-View Stereo多视图立体。
+MVS多视图立体。
+Photogrammetry摄影测量。
+3DGS 3D高斯溅射。
+Gaussian Splatting高斯溅射。
+4D Gaussian Splatting 4D高斯溅射。
+Dynamic Gaussians动态高斯。
+3D Gaussian Animation 3D高斯动画。
+Generative 3D生成式3D。
+Generative Models for 3D 3D生成模型。
+Text-to-3D文本到3D。
+Image-to-3D图像到3D。
+Video-to-3D视频到3D。
+3D-to-3D 3D到3D。
+3D Style Transfer 3D风格迁移。
+3D Domain Adaptation 3D领域适应。
+3D Transfer Learning 3D迁移学习。
+3D Self-Supervised Learning 3D自监督学习。
+3D Contrastive Learning 3D对比学习。
+3D Masked Autoencoders 3D掩码自编码器。
+3D Generative Models 3D生成模型。
+3D Diffusion Models 3D扩散模型。
+3D GANs 3D生成对抗网络。
+3D VAEs 3D变分自编码器。
+3D Flow Models 3D流模型。
+3D Transformers 3D Transformer。
+Point Cloud Transformers点云Transformer。
+PointNet点云深度学习网络。
+PointNet++ PointNet升级版。
+Point Transformer点Transformer。
+PointBERT点BERT。
+Point-MAE点掩码自编码器。
+PointCLIP点CLIP。
+OpenShape开放形状。
+ULIP ULIP方法。
+Point-E点E。
+Shap-E形状E。
+3D LVM 3D大语言模型。
+3D VLM 3D视觉语言模型。
+3D MLLM 3D多模态大语言模型。
+3D-LLM 3D大语言模型。
+GPT-4V(GPT-4 Vision) GPT-4视觉版。
+Gemini Gemini模型。
+Claude 3 Claude 3模型。
+Qwen-VL Qwen视觉语言模型。
+InternVL Intern视觉语言模型。
+LLaVA-1.5 LLaVA 1.5版。
+Video-LLaVA视频LLaVA。
+LLaVA-NeXT LLaVA下一代。
+CogVLM Cog视觉语言模型。
+VisProg视觉编程。
+ViperGPT Viper GPT。
+SeeClick SeeClick。
+ScreenAgent屏幕代理。
+WebGPT Web GPT。
+WebVoyager Web旅行者。
+Multimodal Agents多模态代理。
+Visual Agents视觉代理。
+Robotic Agents机器人代理。
+Embodied Agents具身代理。
+Embodied AI具身人工智能。
+Robotics机器人学。
+Robot Learning机器人学习。
+Reinforcement Learning from Human Feedback从人类反馈的强化学习。
+Imitation Learning模仿学习。
+Behavior Cloning行为克隆。
+Inverse Reinforcement Learning逆强化学习。
+Apprenticeship Learning学徒学习。
+Demonstration Learning演示学习。
+Teleoperation远程操作。
+Motion Planning运动规划。
+Task Planning任务规划。
+Motion Control运动控制。
+Grasping抓取。
+Manipulation操作。
+Navigation导航。
+Perception感知。
+Localization定位。
+Mapping建图。
+SLAM同时定位与建图。
+Visual Servoing视觉伺服。
+Force Control力控制。
+Impedance Control阻抗控制。
+Adaptive Control自适应控制。
+Model Predictive Control模型预测控制。
+Optimal Control最优控制。
+Control Theory控制理论。
+Dynamical Systems动态系统。
+State Estimation状态估计。
+Kalman Filter卡尔曼滤波。
+Extended Kalman Filter扩展卡尔曼滤波。
+Unscented Kalman Filter无迹卡尔曼滤波。
+Particle Filter粒子滤波。
+Bayesian Filtering贝叶斯滤波。
+State Space Models状态空间模型。
+Markov Decision Processes马尔可夫决策过程。
+MDP马尔可夫决策过程。
+Partially Observable MDP部分可观察马尔可夫决策过程。
+POMDP部分可观察马尔可夫决策过程。
+Reinforcement Learning强化学习。
+RL强化学习。
+Value-Based RL基于价值的强化学习。
+Policy-Based RL基于策略的强化学习。
+Actor-Critic演员-评论家方法。
+Model-Based RL基于模型的强化学习。
+Model-Free RL无模型强化学习。
+Q-Learning Q学习。
+SARSA状态-动作-奖励-状态-动作。
+Deep Q-Network深度Q网络。
+DQN深度Q网络。
+Double DQN双DQN。
+Dueling DQN决斗DQN。
+Prioritized Experience Replay优先经验回放。
+Rainbow DQN彩虹DQN。
+REINFORCE REINFORCE算法。
+Policy Gradient策略梯度。
+Actor-Critic演员-评论家。
+Advantage Actor-Critic优势演员-评论家。
+A2C优势演员-评论家。
+Asynchronous Advantage Actor-Critic异步优势演员-评论家。
+A3C异步优势演员-评论家。
+Proximal Policy Optimization近端策略优化。
+PPO近端策略优化。
+Trust Region Policy Optimization信任区域策略优化。
+TRPO信任区域策略优化。
+Soft Actor-Critic软演员-评论家。
+SAC软演员-评论家。
+Twin Delayed DDPG双延迟DDPG。
+TD3双延迟DDPG。
+Deep Deterministic Policy Gradient深度确定性策略梯度。
+DDPG深度确定性策略梯度。
+Distributional RL分布式强化学习。
+Distributional DQN分布式DQN。
+C51 C51算法。
+Quantile Regression DQN分位数回归DQN。
+QR-DQN分位数回归DQN。
+Implicit Quantile Network隐式分位数网络。
+IQN隐式分位数网络。
+Fully Parameterized Quantile Function全参数化分位数函数。
+FQF全参数化分位数函数。
+Rainbow彩虹算法。
+Hindsight Experience Replay后见经验回放。
+HER后见经验回放。
+Curiosity-Driven Exploration好奇心驱动探索。
+Intrinsic Reward内在奖励。
+Count-Based Exploration基于计数的探索。
+Random Network Distillation随机网络蒸馏。
+RND随机网络蒸馏。
+Exploration vs Exploitation探索与利用。
+Multi-Agent Reinforcement Learning多智能体强化学习。
+MARL多智能体强化学习。
+Independent Q-Learning独立Q学习。
+IQL独立Q学习。
+Centralized Training with Decentralized Execution集中训练分散执行。
+CTDE集中训练分散执行。
+Multi-Agent PPO多智能体PPO。
+MAPPO多智能体PPO。
+QMIX QMIX算法。
+VDN值分解网络。
+QTRAN QTRAN算法。
+COMA反事实多智能体。
+MADDPG多智能体深度确定性策略梯度。
+Multi-Agent DDPG多智能体DDPG。
+Mean-Field MARL平均场多智能体强化学习。
+MF-QMIX平均场QMIX。
+Attentional Communication注意力通信。
+CommNet通信网络。
+G2ANet图注意力通信网络。
+Multi-Agent Communication多智能体通信。
+Message Passing消息传递。
+Coordination Graph协调图。
+Role-Based Learning基于角色的学习。
+Hierarchical Reinforcement Learning层次强化学习。
+HRL层次强化学习。
+Options Framework选项框架。
+Semi-MDP半马尔可夫决策过程。
+Subgoal Discovery子目标发现。
+Skill Discovery技能发现。
+Skill Learning技能学习。
+Options选项。
+Macro-Actions宏动作。
+Temporal Abstraction时间抽象。
+State Abstraction状态抽象。
+Action Abstraction动作抽象。
+Transfer Learning in RL强化学习中的迁移学习。
+Meta Reinforcement Learning元强化学习。
+Meta-RL元强化学习。
+RL²强化学习的强化学习。
+MAML模型无关元学习。
+Reptile Reptile算法。
+FOMAML一阶MAML。
+Prototypical Networks原型网络。
+Matching Networks匹配网络。
+Relation Networks关系网络。
+Memory-Augmented RL记忆增强强化学习。
+Neural Turing Machines神经图灵机。
+NTM神经图灵机。
+Differentiable Neural Computer可微神经计算机。
+DNC可微神经计算机。
+Memory Networks记忆网络。
+End-to-End Memory Networks端到端记忆网络。
+Key-Value Memory Networks键值记忆网络。
+Episodic Control情景控制。
+Neural Episodic Control神经情景控制。
+NEC神经情景控制。
+Model-Based Reinforcement Learning基于模型的强化学习。
+World Models世界模型。
+Dreamer梦想家。
+DreamerV2梦想家V2。
+DreamerV3梦想家V3。
+PlaNet PlaNet算法。
+RSSM递归状态空间模型。
+Latent Dynamics潜在动力学。
+Imagination-Based Planning基于想象的规划。
+Model Predictive Control模型预测控制。
+MPC模型预测控制。
+Cross-Entropy Method交叉熵方法。
+CEM交叉熵方法。
+Shooting Methods射击法。
+Trajectory Optimization轨迹优化。
+Planning as Inference规划即推理。
+Probabilistic Planning概率规划。
+Bayesian Planning贝叶斯规划。
+Stochastic Optimization随机优化。
+Evolution Strategies进化策略。
+ES进化策略。
+Genetic Algorithms遗传算法。
+GA遗传算法。
+Evolutionary Algorithms进化算法。
+Neuroevolution神经进化。
+Evolution Strategies进化策略。
+CMA-ES协方差矩阵自适应进化策略。
+Natural Evolution Strategies自然进化策略。
+NES自然进化策略。
+Guided ES引导进化策略。
+Evolutionary Strategy HPO进化策略超参数优化。
+Population-Based Training基于种群的训练。
+PBT基于种群的训练。
+Online Learning在线学习。
+Offline Learning离线学习。
+Batch Learning批量学习。
+Incremental Learning增量学习。
+Lifelong Learning终身学习。
+Continual Learning持续学习。
+Catastrophic Forgetting灾难性遗忘。
+Elastic Weight Consolidation弹性权重巩固。
+EWC弹性权重巩固。
+Memory Replay记忆重放。
+Replay Buffer回放缓冲区。
+Experience Replay经验回放。
+Prioritized Replay优先回放。
+Dual Memory双记忆。
+Progressive Networks渐进网络。
+PathNet路径网络。
+PackNet打包网络。
+HAT硬注意力任务。
+Expert Gate专家门。
+Multi-Task Learning多任务学习。
+MTL多任务学习。
+Hard Parameter Sharing硬参数共享。
+Soft Parameter Sharing软参数共享。
+Cross-Stitch Networks十字绣网络。
+Tensor Fusion Network张量融合网络。
+Multi-Task Deep Neural Networks多任务深度神经网络。
+MT-DNN多任务深度神经网络。
+MMoE混合专家多门。
+Multi-gate Mixture-of-Experts多门混合专家。
+PLE渐进式分层提取。
+PPNet渐进式路径网络。
+MMoE混合专家多门。
+Shared Bottom共享底层。
+Task Tower任务塔。
+Attention Pooling注意力池化。
+Sparse MoE稀疏混合专家。
+Switch Transformers Switch Transformer。
+GLaM通用语言模型。
+PaLM-E具身语言模型。
+GPT-4 GPT-4模型。
+Mixtral混合专家模型。
+MoE混合专家模型。
+Sparse Mixture of Experts稀疏混合专家。
+Router路由器。
+Top-K Routing Top-K路由。
+Expert Parallelism专家并行。
+Data Parallelism数据并行。
+Tensor Parallelism张量并行。
+Pipeline Parallelism流水线并行。
+Model Parallelism模型并行。
+Distributed Training分布式训练。
+Data Parallel数据并行。
+Model Parallel模型并行。
+Distributed Data Parallel分布式数据并行。
+DDP分布式数据并行。
+ZeRO零冗余优化器。
+ZeRO Stage 1 ZeRO第一阶段。
+ZeRO Stage 2 ZeRO第二阶段。
+ZeRO Stage 3 ZeRO第三阶段。
+ZeRO-Offload ZeRO卸载。
+ZeRO-Infinity ZeRO无限。
+FSDP全分片数据并行。
+Fully Sharded Data Parallel全分片数据并行。
+Megatron-LM Megatron语言模型。
+3D Parallelism 3D并行。
+Tensor Parallelism张量并行。
+Pipeline Parallelism流水线并行。
+Data Parallelism数据并行。
+Sequence Parallelism序列并行。
+Expert Parallelism专家并行。
+Context Parallelism上下文并行。
+Ring All-Reduce环形All-Reduce。
+Parameter Server参数服务器。
+PS参数服务器。
+Worker-Server Architecture工作者-服务器架构。
+Async SGD异步SGD。
+Sync SGD同步SGD。
+Hogwild! Hogwild!算法。
+Lock-Free SGD无锁SGD。
+Distributed Optimizers分布式优化器。
+LAMB优化器。
+LARS优化器。
+AdamW AdamW优化器。
+SGD with Momentum带动量的SGD。
+Nesterov Momentum Nesterov动量。
+Adagrad Adagrad优化器。
+Adadelta Adadelta优化器。
+RMSprop RMSprop优化器。
+Adam Adam优化器。
+Adamax Adamax优化器。
+Nadam Nadam优化器。
+AMSGrad AMSGrad优化器。
+AdamP AdamP优化器。
+AdamW AdamW优化器。
+Lion Lion优化器。
+SignSGD SignSGD优化器。
+PowerSGD PowerSGD优化器。
+8-bit Optimizers 8位优化器。
+4-bit Optimizers 4位优化器。
+Mixed Precision Training混合精度训练。
+FP16半精度训练。
+BF16 bfloat16训练。
+TF32 TensorFloat32。
+Automatic Mixed Precision自动混合精度。
+AMP自动混合精度。
+Gradient Accumulation梯度累积。
+Gradient Checkpointing梯度检查点。
+Memory Efficient Attention内存高效注意力。
+FlashAttention Flash注意力。
+FlashAttention-2 Flash注意力第二版。
+PagedAttention分页注意力。
+vLLM vLLM推理框架。
+Text Generation Inference文本生成推理。
+TGI文本生成推理。
+FastTransformer快速Transformer。
+NVIDIA FasterTransformer NVIDIA快速Transformer。
+NVIDIA TensorRT NVIDIA TensorRT。
+ONNX Runtime ONNX运行时。
+TorchScript Torch脚本。
+TorchServe Torch服务。
+Triton推理服务器。
+TensorFlow Serving TensorFlow服务。
+ONNX ONNX格式。
+TorchScript Torch脚本格式。
+GGUF GGUF格式。
+SafeTensors SafeTensors格式。
+Pickle Pickle格式。
+Model Quantization模型量化。
+Quantization量化。
+8-bit Quantization 8位量化。
+4-bit Quantization 4位量化。
+2-bit Quantization 2位量化。
+1-bit Quantization 1位量化。
+PTQ训练后量化。
+QAT量化感知训练。
+Dynamic Quantization动态量化。
+Static Quantization静态量化。
+Quantization-Aware Training量化感知训练。
+Knowledge Distillation知识蒸馏。
+Model Pruning模型剪枝。
+Structured Pruning结构化剪枝。
+Unstructured Pruning非结构化剪枝。
+Magnitude Pruning基于幅度的剪枝。
+Movement Pruning运动剪枝。
+Lottery Ticket Hypothesis彩票假设。
+Winning Tickets中奖彩票。
+Early Bird Tickets早鸟票。
+Model Compression模型压缩。
+Weight Sharing权重共享。
+Low-Rank Factorization低秩分解。
+Tensor Decomposition张量分解。
+CP分解。
+Tucker分解。
+Tensor Train张量列车。
+Matrix Factorization矩阵分解。
+SVD奇异值分解。
+PCA主成分分析。
+NMF非负矩阵分解。
+Low-Rank Adaptation低秩适应。
+LoRA低秩适应。
+AdaLoRA自适应低秩适应。
+DoRA基于权重分解的低秩适应。
+VeRA向量低秩适应。
+LoRA+ LoRA增强版。
+LoRA-FA LoRA特征对齐。
+Full Fine-Tuning全参数微调。
+Partial Fine-Tuning部分参数微调。
+Freeze Unfreeze冻结-解冻。
+Progressive Unfreezing渐进解冻。
+Discriminative Fine-Tuning判别性微调。
+Slanted Triangular Learning Rates倾斜三角形学习率。
+Gradual Unfreezing逐渐解冻。
+Adapter Layers适配器层。
+Bottleneck Adapters瓶颈适配器。
+Houlsby Adapters Houlsby适配器。
+Pfeiffer Adapters Pfeiffer适配器。
+Compacter Compacter适配器。
+AdapterFusion适配器融合。
+AdapterDrop适配器dropout。
+MAM Adapter MAM适配器。
+UniPELT统一参数高效微调。
+PEFT参数高效微调。
+Parameter-Efficient Fine-Tuning参数高效微调。
+Efficient Fine-Tuning高效微调。
+Lightweight Fine-Tuning轻量级微调。
+Delta Tuning delta微调。
+Prompt Tuning提示微调。
+Prefix Tuning前缀微调。
+P-Tuning P调优。
+P-Tuning v2 P调优v2。
+Instruction Tuning指令调优。
+RLHF基于人类反馈的强化学习。
+RLAIF基于AI反馈的强化学习。
+Constitutional AI宪法AI。
+RLAIF AI反馈强化学习。
+DPO直接偏好优化。
+IPO迭代偏好优化。
+ORPO ORPO方法。
+KTO KTO方法。
+NCA神经对比对齐。
+SimPO SimPO方法。
+Online RLHF在线RLHF。
+Offline RLHF离线RLHF。
+Proximal Policy Optimization近端策略优化。
+PPO近端策略优化。
+Reinforcement Learning from Human Preferences从人类偏好的强化学习。
+Reward Modeling奖励建模。
+Preference Modeling偏好建模。
+Bradley-Terry Model Bradley-Terry模型。
+Plackett-Luce Model Plackett-Luce模型。
+Ranking Loss排序损失。
+Contrastive Loss对比损失。
+Hinge Loss铰链损失。
+Logistic Loss逻辑损失。
+Cross-Entropy Loss交叉熵损失。
+Kullback-Leibler Divergence KL散度。
+Jensen-Shannon Divergence JS散度。
+Reverse KL Divergence反向KL散度。
+Forward KL Divergence正向KL散度。
+Alpha Divergence α散度。
+Beta Divergence β散度。
+Fisher Information Fisher信息。
+Natural Gradient自然梯度。
+Trust Region信任区域。
+Line Search线搜索。
+Conjugate Gradient共轭梯度。
+Quasi-Newton Methods拟牛顿方法。
+BFGS BFGS方法。
+L-BFGS L-BFGS方法。
+Newton Method牛顿方法。
+Gradient Descent梯度下降。
+Stochastic Gradient Descent随机梯度下降。
+Mini-Batch Gradient Descent小批量梯度下降。
+Batch Gradient Descent批量梯度下降。
+Momentum动量。
+Nesterov Accelerated Gradient Nesterov加速梯度。
+Adagrad Adagrad方法。
+Adadelta Adadelta方法。
+RMSprop RMSprop方法。
+Adam Adam方法。
+Adamax Adamax方法。
+Nadam Nadam方法。
+AMSGrad AMSGrad方法。
+AdamW AdamW方法。
+AdamP AdamP方法。
+Lion Lion方法。
+SignSGD SignSGD方法。
+PowerSGD PowerSGD方法。
+LAMB LAMB方法。
+LARS LARS方法。
+Lookahead Lookahead方法。
+RAdam RAdam方法。
+Novograd Novograd方法。
+Fromage Fromage方法。
+Sophia Sophia方法。
+Muon Muon方法。
+Optimizer Variance Reduction优化器方差减少。
+SVRG随机方差减少梯度。
+SAGA SAGA方法。
+SARAH SARAH方法。
+ Katyusha Katyusha方法。
+Accelerated Gradient Methods加速梯度方法。
+Nesterov Momentum Nesterov动量。
+Heavy Ball Method重球法。
+Polyak's Momentum Polyak动量。
+Momentum Correction动量修正。
+Warmup热身。
+Learning Rate Scheduling学习率调度。
+StepLR步长学习率。
+MultiStepLR多步学习率。
+ExponentialLR指数学习率。
+CosineAnnealingLR余弦退火学习率。
+CosineAnnealingWarmRestarts余弦退火暖重启。
+ReduceLROnPlateau当指标不改善时降低学习率。
+CyclicLR循环学习率。
+OneCycleLR一周期学习率。
+Linear Warmup线性热身。
+Cosine Warmup余弦热身。
+Constant Warmup常数热身。
+Warmup Decay热身衰减。
+Weight Decay权重衰减。
+L2 Regularization L2正则化。
+L1 Regularization L1正则化。
+Elastic Net弹性网。
+L1/L2 Regularization L1/L2正则化。
+Dropout Dropout正则化。
+DropConnect DropConnect正则化。
+Stochastic Depth随机深度。
+Cutout Cutout正则化。
+MixUp MixUp正则化。
+CutMix CutMix正则化。
+R-Drop R-Drop正则化。
+Label Smoothing标签平滑。
+Focal Loss聚焦损失。
+Dice Loss Dice损失。
+IoU Loss IoU损失。
+Tversky Loss Tversky损失。
+Focal Tversky Loss聚焦Tversky损失。
+Dice-Focal Loss Dice-聚焦损失。
+Lovász-Softmax Loss Lovász-Softmax损失。
+Hausdorff Loss Hausdorff损失。
+Boundary Loss边界损失。
+Surface Loss表面损失。
+Topology-Aware Loss拓扑感知损失。
+DiceCELoss Dice-交叉熵损失。
+DiceFocalLoss Dice-聚焦损失。
+Combined Loss组合损失。
+Auxiliary Loss辅助损失。
+Multi-Task Loss多任务损失。
+Uncertainty Weighted Loss不确定性加权损失。
+GradNorm GradNorm方法。
+Dynamic Weight Average动态加权平均。
+DWA动态加权平均。
+Multi-Objective Optimization多目标优化。
+Pareto Optimization帕累托优化。
+Pareto Front帕累托前沿。
+Multi-Criteria Optimization多准则优化。
+Scalarization标量化。
+Weighted Sum加权和。
+Epsilon-Constraint ε-约束方法。
+Chebyshev Scalarization切比雪夫标量化。
+Hypervolume超体积。
+Pareto Efficiency帕累托效率。
+Pareto Optimality帕累托最优。
+Multi-Objective RL多目标强化学习。
+MORL多目标强化学习。
+Preference-Based RL基于偏好的强化学习。
+Utility Function效用函数。
+Value Function价值函数。
+Q-Value Q值。
+State-Value Function状态价值函数。
+Action-Value Function动作价值函数。
+Advantage Function优势函数。
+TD Error TD误差。
+Temporal Difference Error时序差分误差。
+Bellman Equation贝尔曼方程。
+Bellman Expectation Equation贝尔曼期望方程。
+Bellman Optimality Equation贝尔曼最优方程。
+Dynamic Programming动态规划。
+Policy Iteration策略迭代。
+Value Iteration价值迭代。
+Policy Evaluation策略评估。
+Policy Improvement策略改进。
+Generalized Policy Iteration广义策略迭代。
+Monte Carlo Methods蒙特卡洛方法。
+Temporal Difference Learning时序差分学习。
+TD(λ) TD(λ)方法。
+Eligibility Traces资格迹。
+λ-Return λ-回报。
+Generalized Advantage Estimation广义优势估计。
+GAE广义优势估计。
+GAE(λ) GAE(λ)方法。
+High-Dimensional Continuous Control高维连续控制。
+Policy Gradient Methods策略梯度方法。
+REINFORCE REINFORCE方法。
+Monte Carlo Policy Gradient蒙特卡洛策略梯度。
+Actor-Critic Methods演员-评论家方法。
+Advantage Actor-Critic优势演员-评论家。
+A2C优势演员-评论家。
+Asynchronous Advantage Actor-Critic异步优势演员-评论家。
+A3C异步优势演员-评论家。
+Generalized Advantage Estimation广义优势估计。
+GAE广义优势估计。
+Trust Region Policy Optimization信任区域策略优化。
+TRPO信任区域策略优化。
+Proximal Policy Optimization近端策略优化。
+PPO近端策略优化。
+PPO-Clip PPO-Clip方法。
+PPO-Penalty PPO-Penalty方法。
+Adaptive KL Penalty自适应KL惩罚。
+Trust Region信任区域。
+Natural Policy Gradient自然策略梯度。
+Fisher Information Matrix Fisher信息矩阵。
+Conjugate Gradient共轭梯度。
+Line Search线搜索。
+Kronecker-Factored Approximate Curvature Kronecker因子近似曲率。
+K-FAC K-FAC方法。
+Empirical Fisher经验Fisher。
+Hessian Hessian矩阵。
+Hessian-Vector Product Hessian向量积。
+Second-Order Methods二阶方法。
+Quasi-Newton Methods拟牛顿方法。
+BFGS BFGS方法。
+L-BFGS L-BFGS方法。
+Gauss-Newton高斯-牛顿。
+Levenberg-Marquardt Levenberg-Marquardt。
+Deep Deterministic Policy Gradient深度确定性策略梯度。
+DDPG深度确定性策略梯度。
+Twin Delayed DDPG双延迟DDPG。
+TD3双延迟DDPG。
+Soft Actor-Critic软演员-评论家。
+SAC软演员-评论家。
+Maximum Entropy RL最大熵强化学习。
+Maximum Entropy最大熵。
+Entropy Regularization熵正则化。
+Soft Q-Learning软Q学习。
+Soft Policy Iteration软策略迭代。
+Soft Value Iteration软价值迭代。
+Soft Actor-Critic软演员-评论家。
+SAC软演员-评论家。
+SAC with Automatic Temperature Tuning带自动温度调优的SAC。
+Distributional Soft Actor-Critic分布式软演员-评论家。
+DSAC分布式软演员-评论家。
+Maximum a Posteriori Policy Optimization最大后验策略优化。
+MPO最大后验策略优化。
+Relative Entropy Policy Search相对熵策略搜索。
+REPS相对熵策略搜索。
+Policy Search by Dynamic Programming动态规划策略搜索。
+PILCO基于概率推断的学习控制。
+Probabilistic Inference for Learning Control学习控制的概率推断。
+Gaussian Processes高斯过程。
+Bayesian Optimization贝叶斯优化。
+Gaussian Process Regression高斯过程回归。
+Gaussian Process Classification高斯过程分类。
+Kernel Methods核方法。
+Kernel Trick核技巧。
+Radial Basis Function核径向基函数核。
+RBF核径向基函数核。
+Polynomial Kernel多项式核。
+Sigmoid Kernel Sigmoid核。
+Linear Kernel线性核。
+Kernel Density Estimation核密度估计。
+Kernel PCA核PCA。
+Kernel SVM核SVM。
+Support Vector Machines支持向量机。
+SVM支持向量机。
+Linear SVM线性SVM。
+Kernel SVM核SVM。
+Soft Margin SVM软间隔SVM。
+Hard Margin SVM硬间隔SVM。
+C-SVM C-SVM。
+nu-SVM nu-SVM。
+One-Class SVM单类SVM。
+Support Vector Regression支持向量回归。
+SVR支持向量回归。
+epsilon-SVR epsilon-SVR。
+nu-SVR nu-SVR。
+Dual Problem对偶问题。
+Primal Problem原始问题。
+KKT Conditions KKT条件。
+Slack Variables松弛变量。
+Margin间隔。
+Support Vectors支持向量。
+Hinge Loss铰链损失。
+Squared Hinge Loss平方铰链损失。
+L1 Loss L1损失。
+L2 Loss L2损失。
+Epsilon-Insensitive Loss epsilon不敏感损失。
+SVR Loss SVR损失。
+Ridge Regression岭回归。
+Lasso Regression Lasso回归。
+Elastic Net Regression弹性网回归。
+Logistic Regression逻辑回归。
+Softmax Regression Softmax回归。
+Multinomial Logistic Regression多项式逻辑回归。
+Ordinary Least Squares普通最小二乘法。
+OLS普通最小二乘法。
+Generalized Linear Models广义线性模型。
+GLM广义线性模型。
+Linear Models线性模型。
+Generalized Additive Models广义加性模型。
+GAM广义加性模型。
+Tree-Based Models基于树的模型。
+Decision Trees决策树。
+ID3 ID3算法。
+C4.5 C4.5算法。
+CART分类与回归树。
+Classification And Regression Tree分类与回归树。
+Splitting Criteria分裂准则。
+Gini Impurity Gini不纯度。
+Entropy熵。
+Information Gain信息增益。
+Information Gain Ratio信息增益比。
+Variance Reduction方差减少。
+Mean Squared Error均方误差。
+Mean Absolute Error平均绝对误差。
+Pruning剪枝。
+Pre-Pruning预剪枝。
+Post-Pruning后剪枝。
+Cost Complexity Pruning代价复杂度剪枝。
+Reduced Error Pruning减错剪枝。
+Pessimistic Error Pruning悲观错误剪枝。
+Minimum Description Length Pruning最小描述长度剪枝。
+Ensemble Methods集成方法。
+Bagging装袋法。
+Bootstrap Aggregating自助聚合。
+Bootstrap Sampling自助采样。
+Random Forests随机森林。
+Extra Trees极端随机树。
+Extremely Randomized Trees极端随机树。
+Isolation Forest孤立森林。
+Boosting提升法。
+AdaBoost自适应提升。
+Gradient Boosting梯度提升。
+Gradient Boosting Machines梯度提升机。
+GBM梯度提升机。
+XGBoost极端梯度提升。
+eXtreme Gradient Boosting极端梯度提升。
+LightGBM轻量级梯度提升机。
+Light Gradient Boosting Machine轻量级梯度提升机。
+CatBoost类别特征梯度提升。
+Category Boosting类别特征梯度提升。
+Histogram-Based Gradient Boosting基于直方图的梯度提升。
+GOSS基于梯度的单边采样。
+EFB互斥特征捆绑。
+Exclusive Feature Bundling互斥特征捆绑。
+Gradient-Based One-Side Sampling基于梯度的单边采样。
+Leaf-Wise Growth叶向生长。
+Level-Wise Growth层向生长。
+Maximum Depth最大深度。
+Minimum Samples per Leaf每叶最小样本数。
+Minimum Samples per Split每分裂最小样本数。
+Learning Rate学习率。
+Subsample子采样。
+Colsample_bytree列采样。
+Colsample_bylevel层级列采样。
+Colsample_bynode节点列采样。
+Gamma最小分裂损失减少。
+Regularization正则化。
+Alpha L1正则化。
+Lambda L2正则化。
+Max Delta Step最大delta步长。
+Scale Pos Weight正类权重缩放。
+Early Stopping早停。
+Validation Set验证集。
+Test Set测试集。
+Training Set训练集。
+Train-Test Split训练-测试分割。
+Train-Validation-Test Split训练-验证-测试分割。
+Cross-Validation交叉验证。
+K-Fold Cross-Validation K折交叉验证。
+Stratified K-Fold分层K折交叉验证。
+Time Series Split时间序列分割。
+Leave-One-Out留一法。
+Leave-P-Out留P法。
+Bootstrap Cross-Validation自助交叉验证。
+Repeated K-Fold重复K折交叉验证。
+Nested Cross-Validation嵌套交叉验证。
+Model Selection模型选择。
+Model Evaluation模型评估。
+Metrics指标。
+Classification Metrics分类指标。
+Accuracy准确率。
+Precision精确率。
+Recall召回率。
+Sensitivity灵敏度。
+Specificity特异度。
+F1-Score F1分数。
+F-Beta F-β分数。
+ROC Curve ROC曲线。
+AUC AUC值。
+ROC-AUC ROC-AUC值。
+PR Curve PR曲线。
+PR-AUC PR-AUC值。
+Precision-Recall Curve精确率-召回率曲线。
+Average Precision平均精确率。
+AP平均精确率。
+mAP平均平均精确率。
+Mean Average Precision平均平均精确率。
+Confusion Matrix混淆矩阵。
+True Positives真正例。
+False Positives假正例。
+True Negatives真负例。
+False Negatives假负例。
+Type I Error第一类错误。
+Type II Error第二类错误。
+False Positive Rate假正例率。
+FPR假正例率。
+False Negative Rate假负例率。
+FNR假负例率。
+True Positive Rate真正例率。
+TPR真正例率。
+True Negative Rate真负例率。
+TNR真负例率。
+Positive Predictive Value阳性预测值。
+PPV阳性预测值。
+Negative Predictive Value阴性预测值。
+NPV阴性预测值。
+False Discovery Rate错误发现率。
+FDR错误发现率。
+False Omission Rate错误遗漏率。
+FOR错误遗漏率。
+Prevalence患病率。
+Lift提升度。
+Gain增益。
+Kappa Coefficient Kappa系数。
+Cohen's Kappa Cohen's Kappa。
+Matthews Correlation Coefficient Matthews相关系数。
+MCC Matthews相关系数。
+Informedness知情度。
+Markedness标记度。
+Balanced Accuracy平衡准确率。
+Macro-Averaging宏平均。
+Micro-Averaging微平均。
+Weighted-Averaging加权平均。
+Samples-Averaging样本平均。
+Multi-Class Metrics多分类指标。
+Multi-Label Metrics多标签指标。
+Hamming Loss汉明损失。
+Subset Accuracy子集准确率。
+Exact Match精确匹配。
+Jaccard Score Jaccard分数。
+Dice Score Dice分数。
+Regression Metrics回归指标。
+Mean Squared Error均方误差。
+MSE均方误差。
+Root Mean Squared Error均方根误差。
+RMSE均方根误差。
+Mean Absolute Error平均绝对误差。
+MAE平均绝对误差。
+Mean Absolute Percentage Error平均绝对百分比误差。
+MAPE平均绝对百分比误差。
+Symmetric Mean Absolute Percentage Error对称平均绝对百分比误差。
+SMAPE对称平均绝对百分比误差。
+Mean Squared Logarithmic Error均方对数误差。
+MSLE均方对数误差。
+Root Mean Squared Logarithmic Error均方根对数误差。
+RMSLE均方根对数误差。
+Coefficient of Determination决定系数。
+R² R平方。
+Explained Variance Score解释方差分数。
+Max Error最大误差。
+Median Absolute Error中位数绝对误差。
+Mean Poisson Deviance平均泊松偏差。
+Mean Gamma Deviance平均伽马偏差。
+Mean Tweedie Deviance平均Tweedie偏差。
+D2 Score D2分数。
+Ranking Metrics排序指标。
+Mean Reciprocal Rank平均倒数排名。
+MRR平均倒数排名。
+Normalized Discounted Cumulative Gain归一化折扣累积增益。
+NDCG归一化折扣累积增益。
+DCG折扣累积增益。
+Cumulative Gain累积增益。
+Precision@K K处精确率。
+Recall@K K处召回率。
+F1@K K处F1分数。
+MAP@K K处平均平均精确率。
+Hit Rate命中率。
+Success Rate成功率。
+Coverage覆盖率。
+Novelty新颖性。
+Diversity多样性。
+Serendipity意外性。
+Intra-List Similarity列表内相似度。
+Gini Index基尼系数。
+Entropy熵。
+Calibration Metrics校准指标。
+Expected Calibration Error期望校准误差。
+ECE期望校准误差。
+Maximum Calibration Error最大校准误差。
+MCE最大校准误差。
+Brier Score Brier分数。
+Reliability Diagram可靠性图。
+Calibration Curve校准曲线。
+Probability Calibration概率校准。
+Platt Scaling Platt缩放。
+Isotonic Regression保序回归。
+Temperature Scaling温度缩放。
+Vector Scaling向量缩放。
+Matrix Scaling矩阵缩放。
+Ensemble Calibration集成校准。
+Bayesian Calibration贝叶斯校准。
+Conformal Prediction共形预测。
+Prediction Intervals预测区间。
+Confidence Intervals置信区间。
+Credible Intervals可信区间。
+Bayesian Methods贝叶斯方法。
+Bayesian Inference贝叶斯推断。
+Bayesian Networks贝叶斯网络。
+Bayesian Neural Networks贝叶斯神经网络。
+BNN贝叶斯神经网络。
+Variational Inference变分推断。
+VI变分推断。
+Mean Field Variational Inference平均场变分推断。
+MFVI平均场变分推断。
+Stochastic Variational Inference随机变分推断。
+SVI随机变分推断。
+Black Box Variational Inference黑盒变分推断。
+BBVI黑盒变分推断。
+Variational Autoencoders变分自编码器。
+VAE变分自编码器。
+Evidence Lower Bound证据下界。
+ELBO证据下界。
+Reparameterization Trick重参数化技巧。
+Gaussian Mixture VAEs高斯混合VAE。
+Concrete VAEs Concrete VAE。
+VQ-VAEs向量量化VAE。
+PixelVAE像素VAE。
+NVAE NVAE模型。
+Hierarchical VAEs层次VAE。
+ Ladder VAEs阶梯VAE。
+Beta-VAE β-VAE。
+FactorVAE因子VAE。
+TCVAE总相关VAE。
+InfoVAE信息VAE。
+DIP-VAE DIP-VAE。
+VAE-GAN VAE-GAN。
+Adversarial Autoencoders对抗自编码器。
+AAE对抗自编码器。
+Wasserstein Autoencoders Wasserstein自编码器。
+WAE Wasserstein自编码器。
+Maximum Mean Discrepancy最大平均差异。
+MMD最大平均差异。
+Kernel Two-Sample Test核两样本检验。
+Wasserstein Distance Wasserstein距离。
+Earth Mover's Distance推土机距离。
+Optimal Transport最优传输。
+Sinkhorn Distance Sinkhorn距离。
+Sinkhorn Algorithm Sinkhorn算法。
+Cuturi's Algorithm Cuturi算法。
+Entropic Regularization熵正则化。
+Dual Formulation对偶形式。
+Primal Formulation原始形式。
+Transport Plan传输计划。
+Transport Map传输映射。
+Pushforward Mapping前推映射。
+Pullback Mapping回拉映射。
+Measure Theory测度论。
+Probability Measures概率测度。
+Borel Measures Borel测度。
+Lebesgue Measure Lebesgue测度。
+Gaussian Measures高斯测度。
+Mixture Measures混合测度。
+Convergence in Distribution依分布收敛。
+Convergence in Probability依概率收敛。
+Almost Sure Convergence几乎必然收敛。
+Convergence in Mean平方平均收敛。
+Law of Large Numbers大数定律。
+Central Limit Theorem中心极限定理。
+Slutsky's Theorem Slutsky定理。
+Continuous Mapping Theorem连续映射定理。
+Delta Method Delta方法。
+Bootstrap Methods自助法。
+Jackknife Methods刀切法。
+Permutation Tests置换检验。
+Randomization Tests随机化检验。
+Monte Carlo Methods蒙特卡洛方法。
+Monte Carlo Integration蒙特卡洛积分。
+Importance Sampling重要性采样。
+Rejection Sampling拒绝采样。
+MCMC马尔可夫链蒙特卡洛。
+Markov Chain Monte Carlo马尔可夫链蒙特卡洛。
+Metropolis-Hastings Algorithm Metropolis-Hastings算法。
+Gibbs Sampling Gibbs采样。
+Slice Sampling切片采样。
+NUTS No-U-Turn采样器。
+No-U-Turn Sampler No-U-Turn采样器。
+Hamiltonian Monte Carlo哈密尔顿蒙特卡洛。
+HMC哈密尔顿蒙特卡洛。
+Hybrid Monte Carlo混合蒙特卡洛。
+Langevin Dynamics Langevin动力学。
+SGLD随机梯度Langevin动力学。
+SGHMC随机梯度哈密尔顿蒙特卡洛。
+SVRG-Langevin SVRG-Langevin。
+BBVI黑盒变分推断。
+Black Box Variational Inference黑盒变分推断。
+Score Function Estimator得分函数估计器。
+REINFORCE Estimator REINFORCE估计器。
+Baseline基线。
+Control Variate控制变量。
+Reparameterization Estimator重参数化估计器。
+Pathwise Derivative Estimator路径导数估计器。
+Straight-Through Estimator直通估计器。
+STE直通估计器。
+Gumbel-Softmax Gumbel-Softmax。
+Concrete Distribution Concrete分布。
+REBAR REBAR方法。
+RELAX RELAX方法。
+MuProp MuProp方法。
+Gradient Estimation梯度估计。
+Score Function得分函数。
+Likelihood Ratio似然比。
+Policy Gradient策略梯度。
+Black Box Gradient黑盒梯度。
+Zero-Order Optimization零阶优化。
+Derivative-Free Optimization无导数优化。
+Finite Differences有限差分。
+Simultaneous Perturbation Stochastic Approximation同时扰动随机逼近。
+SPSA同时扰动随机逼近。
+Evolutionary Strategies进化策略。
+ES进化策略。
+Genetic Algorithms遗传算法。
+GA遗传算法。
+Differential Evolution差分进化。
+DE差分进化。
+Particle Swarm Optimization粒子群优化。
+PSO粒子群优化。
+Ant Colony Optimization蚁群优化。
+ACO蚁群优化。
+Simulated Annealing模拟退火。
+SA模拟退火。
+Tabu Search禁忌搜索。
+TS禁忌搜索。
+Guided Local
